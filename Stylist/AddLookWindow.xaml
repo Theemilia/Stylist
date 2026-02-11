@@ -1,0 +1,161 @@
+﻿<Window
+    Height="550"
+    Title="AddLookWindow"
+    Width="800"
+    mc:Ignorable="d"
+    x:Class="Stylist.AddLookWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Stylist"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+
+        <!--  Logo (Red Square)  -->
+        <Image
+            Grid.Column="0"
+            Height="30"
+            HorizontalAlignment="Left"
+            Margin="5,0,0,0"
+            Source="/Content/Main/free-icon-fashion-designer-4515594.png"
+            VerticalAlignment="Center"
+            Width="30" />
+        <!--  Navigation Buttons  -->
+
+
+        <!--  Изображения (Кнопки)  -->
+        <StackPanel
+            Grid.Column="1"
+            Grid.Row="1"
+            Grid.RowSpan="2"
+            HorizontalAlignment="Center"
+            Orientation="Vertical"
+            VerticalAlignment="Center">
+            <Label
+                FontSize="18"
+                FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+                Добавление образа
+            </Label>
+
+            <TextBox
+                Margin="5"
+                Name="txtTitle"
+                Text="Название" />
+            <Button
+                Click="btnTop_Click"
+                Content="Верх"
+                Margin="5"
+                Name="btnTop" />
+            <Image
+                Margin="5"
+                Name="imgTop"
+                Visibility="Collapsed"
+                Width="60px" />
+            <StackPanel Orientation="Horizontal">
+                <Button
+                    Click="btnAccessory1_Click"
+                    Content="Аксессуар 1"
+                    Margin="5"
+                    Name="btnAccessory1" />
+                <Image
+                    Margin="5"
+                    Name="imgAccessory1"
+                    Visibility="Collapsed"
+                    Width="60px" />
+                <Button
+                    Click="btnBottom_Click"
+                    Content="Низ"
+                    Margin="5"
+                    Name="btnBottom" />
+                <Image
+                    Margin="5"
+                    Name="imgBottom"
+                    Visibility="Collapsed"
+                    Width="60px" />
+                <Button
+                    Click="btnAccessory2_Click"
+                    Content="Аксессуар 2"
+                    Margin="5"
+                    Name="btnAccessory2" />
+                <Image
+                    Margin="5"
+                    Name="imgAccessory2"
+                    Visibility="Collapsed"
+                    Width="60px" />
+            </StackPanel>
+            <Button
+                Click="btnShoes_Click"
+                Content="Обувь"
+                Margin="5"
+                Name="btnShoes" />
+            <Image
+                Margin="5"
+                Name="imgShoes"
+                Visibility="Collapsed"
+                Width="60px" />
+            <TextBox
+                AcceptsReturn="True"
+                AcceptsTab="True"
+                BorderBrush="#87000000"
+                Height="100"
+                Margin="0,20,0,0"
+                Name="txtDescr"
+                Text="Описание"
+                TextWrapping="Wrap" />
+            
+            <TextBlock
+                Margin="0,20,0,0"
+                Visibility="Collapsed"
+                Name="applicationIdLabel"
+                >Id заявки:</TextBlock>
+            <ComboBox
+                BorderBrush="#87000000"
+                Visibility="Collapsed"
+                Margin="0,0,0,0"
+                Name="applicationId"
+                Text="Id Заявки" />
+        </StackPanel>
+
+        <!--  Нижняя строка  -->
+        <StackPanel
+            Grid.Column="1"
+            Grid.Row="3"
+            HorizontalAlignment="Center"
+            Orientation="Horizontal">
+            <Button
+                Content="Сохранить"
+                Margin="5"
+                Name="btnSave" Click="btnSave_Click" />
+            <Button
+                Content="Сброс"
+                Margin="5"
+                Name="btnClear" Click="btnClear_Click"  />
+            <Button
+                Content="Случайно"
+                Margin="5"
+                Name="btnRandom" Click="btnRandom_Click" />
+
+        </StackPanel>
+
+        <materialDesign:Snackbar
+            Background="DarkRed"
+            Grid.ColumnSpan="3"
+            Grid.Row="3"
+            Message=""
+            Name="snackbarError" />
+    </Grid>
+</Window>

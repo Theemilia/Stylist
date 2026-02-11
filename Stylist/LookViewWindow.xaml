@@ -1,0 +1,66 @@
+﻿<Window
+    Height="714"
+    Title="LookViewWindow"
+    Width="936"
+    mc:Ignorable="d"
+    x:Class="Stylist.LookViewWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Stylist"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Image
+                Grid.Row="0"
+                Name="currClothImage"
+                Source="\Content\Main\free-icon-fashion-designer-4515594.png" />
+            <TextBlock
+                FontSize="18"
+                Grid.Row="1"
+                Margin="12"
+                Name="clothName" />
+            <StackPanel
+                Grid.Row="2"
+                HorizontalAlignment="Center"
+                Orientation="Horizontal">
+                <Button
+                    Click="prevImage_Click"
+                    Content="Назад"
+                    Margin="5"
+                    Name="prevImage" />
+                <Button
+                    Click="nextImage_Click"
+                    Content="Далее"
+                    Name="nextImage" />
+            </StackPanel>
+        </Grid>
+
+
+        <Grid Grid.Column="1" HorizontalAlignment="Center">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                FontSize="18"
+                Grid.Row="1"
+                Margin="12"
+                Name="lookDescription"
+                Text="Desc" />
+        </Grid>
+    </Grid>
+</Window>
